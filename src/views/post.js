@@ -95,8 +95,7 @@ const CODE_CSS = `
     .hljs-link { color: #a8d4a0; text-decoration: underline; }
     .hljs-addition { color: #a8d4a0; background: rgba(46,160,67,0.15); }
     .hljs-deletion { color: #e06c75; background: rgba(224,108,117,0.15); }
-    blockquote { position: relative; background: var(--card-bg, #f0ece2); border-left: 4px solid var(--input-border, #c4b89e); border-radius: 0 12px 12px 0; padding: 16px 20px 16px 48px; margin: 16px 0; color: var(--text-body, #6b5d45); font-style: italic; line-height: 1.8; }
-    blockquote::before { content: '\\201C'; position: absolute; left: 14px; top: 8px; font-size: 48px; color: var(--input-border, #c4b89e); font-family: Georgia, serif; line-height: 1; font-style: normal; }
+    blockquote { position: relative; background: var(--card-bg, #f0ece2); border-left: 4px solid var(--input-border, #c4b89e); border-radius: 0 12px 12px 0; padding: 16px 20px; margin: 16px 0; color: var(--text-body, #6b5d45); font-style: italic; line-height: 1.8; }
     blockquote p { margin: 0; }
     blockquote p + p { margin-top: 8px; }
     details { background: var(--card-bg, #f5f2eb); border: 1.5px solid var(--card-border, #ddd6c6); border-radius: 12px; padding: 0; margin: 16px 0; overflow: hidden; }
