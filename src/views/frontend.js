@@ -120,6 +120,9 @@ ${footerHTML(settings)}
   <script>
 ${CLIENT_UTILS}
     (function(){
+      // 兜底：打包工具若注入 esbuild 的 __name helper（keep_names），
+      // 下面的 toString() 内联会把调用带进浏览器；这里提供 no-op，避免 ReferenceError。
+      var __name = function (f) { return f; };
       var escHtml = ${escHtml.toString()};
       var fmtDateCN = ${fmtDateCN.toString()};
       var listUrl = ${listUrl.toString()};

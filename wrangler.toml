@@ -4,6 +4,16 @@ compatibility_date = "2026-07-01"
 compatibility_flags = ["nodejs_compat"]
 
 # ============================================
+# 打包选项
+# ============================================
+# 关闭 esbuild 的 keepNames（默认 true）。它会给函数体注入 __name(fn, "name") 调用，
+# 而首页会把 postListHTML.toString() 内联进浏览器脚本 —— 浏览器没有 __name，
+# 点击分类 / 翻页时 postListHTML 里的 __name(card, "card") 直接抛 ReferenceError，
+# 被 fetch().catch 吞成「加载失败，请刷新重试」。服务端 SSR 走真函数，所以刷新就正常。
+# 本项目源码不压缩，关闭后函数名依然保留，代价只是异常调用栈少一点名字。
+keep_names = false
+
+# ============================================
 # 静态资源配置
 # ============================================
 [assets]
